@@ -1,6 +1,6 @@
 # HistoRange
 
-[![tests](https://github.com/JiayuEllieSu/HistoRange/actions/workflows/tests.yml/badge.svg)](https://github.com/JiayuEllieSu/HistoRange/actions/workflows/tests.yml)
+[![tests](https://github.com/superposedly/HistoRange/actions/workflows/tests.yml/badge.svg)](https://github.com/superposedly/HistoRange/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 HistoRange is a computational framework for spatial transcriptomics that uses registered H&E histology to define a spatially varying anisotropic transport geometry for secreted ligand signaling. It separates spatial association detection from post-detection effective-range estimation so that a fitted scale is reported quantitatively only when the data support it.
@@ -25,7 +25,7 @@ Manuscript submitted to PLOS Computational Biology. Preprint on [Biorxiv](). .
 HistoRange needs Python 3.10 or newer, NumPy and SciPy.
 
 ```bash
-git clone https://github.com/JiayuEllieSu/HistoRange.git
+git clone https://github.com/superposedly/HistoRange.git
 cd HistoRange
 pip install .
 ```

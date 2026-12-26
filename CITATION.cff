@@ -7,8 +7,8 @@ authors:
   - family-names: Su
     given-names: Jiayu Ellie
     affiliation: Phillips Academy, Andover, Massachusetts, USA
-repository-code: "https://github.com/JiayuEllieSu/HistoRange"
-url: "https://github.com/JiayuEllieSu/HistoRange"
+repository-code: "https://github.com/superposedly/HistoRange"
+url: "https://github.com/superposedly/HistoRange"
 license: MIT
 abstract: >-
   HistoRange is a computational framework for spatial transcriptomics that uses

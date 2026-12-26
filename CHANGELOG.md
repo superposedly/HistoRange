@@ -44,5 +44,5 @@ All notable changes to this project are recorded here. The format follows
   parametric bootstrap with wrong-ligand calibration, Benjamini–Hochberg control, T1 range
   estimation, boundary-aware range reporting, and evidence-layer helpers.
 
-[Unreleased]: https://github.com/JiayuEllieSu/HistoRange/compare/a510971...HEAD
-[0.1.0]: https://github.com/JiayuEllieSu/HistoRange/commit/a510971
+[Unreleased]: https://github.com/superposedly/HistoRange/compare/a510971...HEAD
+[0.1.0]: https://github.com/superposedly/HistoRange/commit/a510971

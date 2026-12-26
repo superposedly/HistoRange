@@ -26,7 +26,7 @@ def test_metadata_has_no_placeholder_urls():
     for name in ("README.md", "CITATION.cff", "pyproject.toml"):
         text = (ROOT / name).read_text(encoding="utf-8")
         assert "OWNER" not in text and "example.com" not in text, name
-        assert "github.com/JiayuEllieSu/HistoRange" in text, name
+        assert "github.com/superposedly/HistoRange" in text, name
 
 
 def test_requirements_match_pyproject():
